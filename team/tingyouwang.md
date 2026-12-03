@@ -1,7 +1,7 @@
 ---
 layout: member
 title: Tingyou Wang
-position: Research Associate
+position: Research Assistant Professor
 handle: tingyouwang
 email: tywang@northwestern.edu
 photo: tingyouwang.png
