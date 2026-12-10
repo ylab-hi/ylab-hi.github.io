@@ -10,6 +10,12 @@ permalink: /photo/
 
 ---
 
+### 2026 Winter 
+
+<img src="{{ site.url }}{{ site.baseurl }}/images/grouppic/2026.jpg" style="width: 600px">
+
+---
+
 ### 2025 Winter 
 
 <img src="{{ site.url }}{{ site.baseurl }}/images/grouppic/2025.jpg" style="width: 600px">
